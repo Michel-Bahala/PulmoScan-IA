@@ -1,0 +1,22 @@
+{
+    "model_name": "PulmoScan AI",
+    "architecture": "MobileNetV3Small",
+    "input_size": [
+        224,
+        224,
+        3
+    ],
+    "classes": [
+        "Bengin cases",
+        "Malignant cases",
+        "Normal cases"
+    ],
+    "class_indices": {
+        "Bengin cases": 0,
+        "Malignant cases": 1,
+        "Normal cases": 2
+    },
+    "preprocessing": "MobileNetV3Small include_preprocessing=True",
+    "rescale_required": false,
+    "test_accuracy": 0.9106
+}
